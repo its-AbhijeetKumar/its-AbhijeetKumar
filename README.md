@@ -89,7 +89,7 @@
 </p>
 
 [<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133871887-f15f728a-7143-4762-93dc-3e87dea27bf5.png">](https://www.youtube.com/)
-[<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133849117-181bf0d9-90d6-4413-b802-5cbd1f13edd9.png"/>](https://github.com/its-AbhijeetKumar/its-AbhijeetKumar/files/7188283/What.s.App.Number.docx)
+[<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133849117-181bf0d9-90d6-4413-b802-5cbd1f13edd9.png"/>]
 [<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133850121-067939f8-c4b8-4fd9-ae64-2aa7e1a81383.png">](https://twitter.com/l_its_abhi____l)
 [<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133839644-ba1b91ad-f37d-4e3f-8a6e-329ed1bb5bd8.png">](https://web.telegram.org/)
 [<img align="right" width="30" height="30" src="https://user-images.githubusercontent.com/79626965/133839566-e4454150-70e1-40e8-ac9e-1b78caad9c96.png">](https://www.instagram.com/l_its_a.k_l/)
